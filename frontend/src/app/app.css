@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+.card {
+  width: 85%;
+  max-width: 900px;
+  margin: 50px auto;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #4f46e5;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+button {
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+.p-button {
+  border-radius: 12px !important;
+}
+
+.p-datatable {
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.p-datatable th {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed) !important;
+  color: white !important;
+  font-size: 15px;
+  text-align: center;
+  padding: 15px;
+}
+
+.p-datatable td {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+.p-datatable tbody tr {
+  transition: 0.3s;
+}
+
+.p-datatable tbody tr:hover {
+  background: #eef2ff !important;
+  transform: scale(1.01);
+}
+
+.p-datatable tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.p-button-success {
+  background: #22c55e !important;
+  border: none !important;
+}
+
+.p-button-danger {
+  background: #ef4444 !important;
+  border: none !important;
+}
+.scroll-top {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  z-index: 999;
+}
+
+.scroll-top:hover {
+  transform: scale(1.1);
+}

@@ -1,0 +1,84 @@
+<!--
+<h1>Görev Listesi</h1>
+
+<button pButton label="Görev Ekle" (click)="openDialog()"></button>
+
+
+
+
+<p>Task sayısı: {{ tasks.length }}</p>
+
+<ul>
+  <li *ngFor="let task of tasks">
+    {{ task.title }}
+  </li>
+</ul> 
+<div class="card">
+  <p-table [value]="tasks">
+    <ng-template #header>
+      <tr>
+        <th>Title</th>
+      </tr>
+    </ng-template>
+
+    <ng-template #body let-task>
+      <tr>
+        <td>{{ task.title }}</td>
+      </tr>
+    </ng-template>
+  </p-table>
+</div>-->
+
+<h1>Görev Listesi</h1>
+
+<button 
+  pButton 
+  label="Görev Ekle" 
+  icon="pi pi-plus"
+  (click)="openDialog()">
+</button>
+
+<div class="card" style="margin-top: 20px;">
+  <p-table [value]="tasks">
+
+    <ng-template #header>
+      <tr>
+        <th>Title</th>
+        <th style="width: 120px;">İşlemler</th>
+      </tr>
+    </ng-template>
+
+    <ng-template #body let-task>
+      <tr>
+        <td>{{ task.title || task.Title }}</td>
+
+        <td style="display: flex; gap: 8px;">
+          <button 
+            pButton 
+            icon="pi pi-pencil" 
+            severity="info"
+            (click)="editTask(task)">
+          </button>
+
+          <button 
+            pButton 
+            icon="pi pi-trash" 
+            severity="danger"
+            (click)="deleteTask(task)">
+          </button>
+        </td>
+      </tr>
+    </ng-template>
+
+    <ng-template #emptymessage>
+      <tr>
+        <td colspan="2">Henüz görev yok.</td>
+      </tr>
+    </ng-template>
+
+  </p-table>
+</div>
+<button class="scroll-top" (click)="scrollToTop()">
+  ⬆
+</button>
+<button class="scroll-top" (click)="scrollToTop()">⬆</button>

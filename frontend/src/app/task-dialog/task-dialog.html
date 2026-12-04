@@ -1,0 +1,14 @@
+<div style="display: flex; flex-direction: column; gap: 12px;">
+  <input 
+    pInputText 
+    type="text" 
+    placeholder="Görev gir"
+    [(ngModel)]="title" />
+
+  <button 
+    pButton 
+    label="Kaydet" 
+    icon="pi pi-check"
+    (click)="save()">
+  </button>
+</div>
